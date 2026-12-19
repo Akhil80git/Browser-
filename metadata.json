@@ -1,0 +1,6 @@
+{
+  "name": "Orbit Browser",
+  "description": "A built-in multi-tab web browser with quick-launch access for YouTube, Google, Render, Vercel, Netlify, and other websites inside one unified workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
